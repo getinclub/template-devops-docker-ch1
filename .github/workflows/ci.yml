@@ -9,4 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t devops-ch1 .
+      - run: docker build -t devops-docker-ch1 .
+      - name: Container must run successfully
+        run: docker run --rm devops-docker-ch1
